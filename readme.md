@@ -91,10 +91,15 @@
         <a href="https://www.npmjs.com/package/erh-js-sdk"><img src="https://img.shields.io/npm/v/erh-js-sdk?style=flat-square&logo=npm&label=erh-js-sdk" alt="erh-js-sdk on npm" /></a><br/>
         <a href="https://github.com/dennislee928/Ethic-Latex"><img src="https://img.shields.io/badge/Source-Ethic--Latex-181717?style=flat-square&logo=github" alt="Source on GitHub" /></a>
       </p>
+     
     </td>
   </tr>
+  
 </table>
-
+<h3> Open-source Contributions: </h3> 
+      <p>Apache_superset: https://github.com/apache/superset/pull/46141</p>
+      <p>Afonguwu_tool-box:https://github.com/Afonguwu/tool-box/pull/22</p>
+      
 ---
 
 ## 🧠 About Me
