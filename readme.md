@@ -84,7 +84,8 @@
       <p>
         <a href="https://marketplace.visualstudio.com/items?itemName=jest-test-team.hw-security"><img src="https://vsmarketplacebadges.dev/installs-short/jest-test-team.hw-security.svg?label=HW%20Security%20Workbench&style=flat-square" alt="HW Security Workbench installs" /></a><br/>
         <a href="https://marketplace.visualstudio.com/items?itemName=jest-test-team.endpoint-security"><img src="https://vsmarketplacebadges.dev/installs-short/jest-test-team.endpoint-security.svg?label=Endpoint%20Security&style=flat-square" alt="Endpoint Security installs" /></a><br/>
-        <a href="https://marketplace.visualstudio.com/items?itemName=jest-test-team.julia-profiler"><img src="https://vsmarketplacebadges.dev/installs-short/jest-test-team.julia-profiler.svg?label=Julia%20Profiler&style=flat-square" alt="Julia Profiler installs" /></a><br/>
+                <a href="https://marketplace.visualstudio.com/items?itemName=jest-test-team.configguard"><img src="https://vsmarketplacebadges.dev/installs-short/jest-test-team.julia-profiler.svg?label=Julia%20Profiler&style=flat-square" alt="Julia Profiler installs" /></a><br/>
+        <a href="[https://marketplace.visualstudio.com/items?itemName=jest-test-team.julia-profiler](https://marketplace.visualstudio.com/items?itemName=jest-test-team.configguard"><img src="https://vsmarketplacebadges.dev/installs-short/jest-test-team.jconfigguard.svg?label=configguard%20Profiler&style=flat-square" alt="configguard installs" /></a><br/>
         <a href="https://github.com/Jest-Test-Team/ide-extension"><img src="https://img.shields.io/badge/Source-ide--extension-181717?style=flat-square&logo=github" alt="Source on GitHub" /></a>
       </p>
     </td>
