@@ -55,13 +55,14 @@
             </p>
       </p>
           </p>
-        ### Rust / Crates.io Packages
 
-[![afg-core](https://img.shields.io/crates/d/afg-core?style=flat-square&logo=rust&label=afg-core&color=CE412B)](https://crates.io/crates/afg-core)
-[![afg-detect](https://img.shields.io/crates/d/afg-detect?style=flat-square&logo=rust&label=afg-detect&color=CE412B)](https://crates.io/crates/afg-detect)
-[![afg-executor](https://img.shields.io/crates/d/afg-executor?style=flat-square&logo=rust&label=afg-executor&color=CE412B)](https://crates.io/crates/afg-executor)
-[![afg-report](https://img.shields.io/crates/d/afg-report?style=flat-square&logo=rust&label=afg-report&color=CE412B)](https://crates.io/crates/afg-report)
-[![agentforge-guard](https://img.shields.io/crates/d/agentforge-guard?style=flat-square&logo=rust&label=agentforge-guard&color=CE412B)](https://crates.io/crates/agentforge-guard)
+### Rust / Crates.io Packages
+
+[![afg-core](https://img.shields.io/crates/d/afg-core?style=flat-square&logo=rust&label=afg-core&color=CE412B)](https://crates.io/crates/afg-core)</br>
+[![afg-detect](https://img.shields.io/crates/d/afg-detect?style=flat-square&logo=rust&label=afg-detect&color=CE412B)](https://crates.io/crates/afg-detect)</br>
+[![afg-executor](https://img.shields.io/crates/d/afg-executor?style=flat-square&logo=rust&label=afg-executor&color=CE412B)](https://crates.io/crates/afg-executor)</br>
+[![afg-report](https://img.shields.io/crates/d/afg-report?style=flat-square&logo=rust&label=afg-report&color=CE412B)](https://crates.io/crates/afg-report)</br>
+[![agentforge-guard](https://img.shields.io/crates/d/agentforge-guard?style=flat-square&logo=rust&label=agentforge-guard&color=CE412B)](https://crates.io/crates/agentforge-guard)</br>
     </td>
     <td valign="top" width="33%">
       <h3>🦀 rp_app: Edge Security Gateway</h3>
