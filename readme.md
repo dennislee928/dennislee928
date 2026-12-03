@@ -51,6 +51,8 @@
         <a href="https://github.com/marketplace/actions/serverless-e2e-tester-robot-framework-by-dennis"><img src="https://img.shields.io/badge/Serverless_E2E_Tester-Marketplace-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="Serverless E2E Tester (Robot Framework)" /></a><br/>
         <a href="https://github.com/marketplace/actions/community-pulse-reporter"><img src="https://img.shields.io/badge/Community_Pulse_Reporter-Marketplace-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="Community Pulse Reporter" /></a><br/>
         <a href="https://github.com/marketplace/actions/agentforge-guard"><img src="https://img.shields.io/badge/AgentForge_Guard-Marketplace-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="AgentForge Guard" /></a>
+  <a href="https://github.com/marketplace/actions/configguard-secret-scan"><img src="https://img.shields.io/badge/Configguard_Secret_scan-Marketplace-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="AgentForge Guard" /></a>
+            </p>
       </p>
           </p>
     </td>
@@ -63,7 +65,10 @@
         <a href="https://github.com/Jest-Test-Team/rp_app/commits"><img src="https://img.shields.io/github/last-commit/Jest-Test-Team/rp_app?style=flat-square&label=last%20commit" alt="Last commit" /></a>
       </p>
     </td>
+        
   </tr>
+
+    
   <tr>
     <td valign="top" width="33%">
       <h3>🧩 VS Code Marketplace</h3>
