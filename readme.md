@@ -10,7 +10,7 @@
 [![Booking](https://img.shields.io/badge/Book_a_meeting-SimplyMeet-0A66C2?style=flat-square&logo=googlecalendar&logoColor=white)](https://app.simplymeet.me/dennislee-rootcicd)
 [![Devpost](https://img.shields.io/badge/Devpost-dennislee928-003E54?style=flat-square&logo=devpost&logoColor=white)](https://devpost.com/dennislee928/achievements)
 
-[![committers.top badge](https://user-badge.committers.top/taiwan/dennislee928.svg)](https://user-badge.committers.top/taiwan/dennislee928)
+[![dennislee928 on GitRanks: gitranks Elite · level 4 of 5](https://gitranks.com/badge/user/dennislee928/tier.svg?by=followers&scope=country&extra=level)](https://gitranks.com/profile/dennislee928/country)
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dennislee928&show_icons=true&include_all_commits=true&theme=radical)
 
