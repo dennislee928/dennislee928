@@ -12,6 +12,9 @@
 
 [![dennislee928 on GitRanks: gitranks Elite · level 4 of 5](https://gitranks.com/badge/user/dennislee928/tier.svg?by=followers&scope=country&extra=level)](https://gitranks.com/profile/dennislee928/country)
 
+[![GitHub Commits Badge](https://ghcommits.com/api/badge/dennislee928.svg)](https://ghcommits.com/u/dennislee928)
+
+
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dennislee928&show_icons=true&include_all_commits=true&theme=radical)
 
 </div>
