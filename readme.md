@@ -120,6 +120,7 @@
 ### Open-source Contributions
 
 [![LFX](https://img.shields.io/badge/LFX-OpenTelemetry_Contributor-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white)](https://app.lfx.dev/u/dennislee928)
+[![Holopin](https://img.shields.io/badge/Holopin-@dennislee928-00C853?style=for-the-badge)](https://www.holopin.io/@dennislee928)
 [![OTel](https://img.shields.io/badge/OpenTelemetry-Released_Contributor-7C3AED?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.167.0/CHANGELOG.md#L269)
 [![Apache](https://img.shields.io/badge/Apache_Superset-Contributor-D22128?style=for-the-badge&logo=apache&logoColor=white)](https://github.com/apache/superset/pull/46141)
 
