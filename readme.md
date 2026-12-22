@@ -115,11 +115,32 @@
   </tr>
   
 </table>
-<h3> Open-source Contributions: </h3> 
-      <p>Apache_superset: https://github.com/apache/superset/pull/46141</p>
-      <p>Afonguwu_tool-box:https://github.com/Afonguwu/tool-box/pull/22</p>
-     <p>OrbitOS: https://github.com/codehubbers/OrbitOS/pull/190</p>
-      
+
+
+### Open-source Contributions
+
+[![OTel](https://img.shields.io/badge/OpenTelemetry-Released_Contributor-7C3AED?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.167.0/CHANGELOG.md#L269)
+[![Apache](https://img.shields.io/badge/Apache_Superset-Contributor-D22128?style=for-the-badge&logo=apache&logoColor=white)](https://github.com/apache/superset/pull/46141)
+
+[![Go](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-collector-contrib/53246?label=OTel%20Go%20%2353246&logo=go&style=flat-square)](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53246)
+[![Python](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-python-contrib/5357?label=OTel%20Python%20%235357&logo=python&style=flat-square)](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5357)
+[![Apache](https://img.shields.io/github/pulls/detail/state/apache/superset/46141?label=Superset%20%2346141&logo=apache&style=flat-square)](https://github.com/apache/superset/pull/46141)
+
+### Software Supply Chain Security
+
+[![Sigstore](https://img.shields.io/badge/Sigstore-Cosign-00A3E0?style=flat-square&logo=sigstore&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L91)
+[![SLSA](https://img.shields.io/badge/SLSA-Build_Provenance-6554C0?style=flat-square)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L93)
+[![npm](https://img.shields.io/badge/npm-Provenance-CB3837?style=flat-square&logo=npm)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L150)
+[![Unsafe](https://img.shields.io/badge/unsafe-forbidden-success?style=flat-square&logo=rust&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/Cargo.toml#L23)
+[![Dependencies](https://deps.rs/repo/github/dennislee928/AgentForge-Guard/status.svg)](https://deps.rs/repo/github/dennislee928/AgentForge-Guard)
+
+### Engineering & Quality Assurance
+
+[![Parity](https://img.shields.io/badge/CLI_Parity-Rust_%7C_Node.js_%7C_Go-00897B?style=flat-square)](https://github.com/Jest-Test-Team/onchain-qa/blob/main/scripts/cli-parity.sh)
+[![Test](https://img.shields.io/badge/Parity_Tests-20_Scenarios-6E56CF?style=flat-square)](https://github.com/Jest-Test-Team/onchain-qa/blob/main/scripts/cli-parity.sh)
+[![WASM](https://img.shields.io/badge/WASM-Drift_Check-654FF0?style=flat-square&logo=webassembly&logoColor=white)](https://github.com/Jest-Test-Team/onchain-qa/blob/main/.github/workflows/ci.yml)
+
+
 ---
 
 ## 🧠 About Me
