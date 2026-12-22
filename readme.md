@@ -135,7 +135,7 @@
 [![Unsafe](https://img.shields.io/badge/unsafe-forbidden-success?style=flat-square&logo=rust&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/Cargo.toml#L23)
 [![dependency status](https://deps.rs/crate/configguard-core/0.1.3/status.svg)](https://deps.rs/crate/configguard-core/0.1.3)
 [![REUSE status](https://api.reuse.software/badge/github.com/dennislee928/ConfigGuard)](https://api.reuse.software/info/github.com/dennislee928/ConfigGuard)
-
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18517/badge)](https://www.bestpractices.dev/projects/18517)
 
 ### Engineering & Quality Assurance
 
