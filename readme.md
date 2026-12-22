@@ -126,13 +126,16 @@
 [![Python](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-python-contrib/5357?label=OTel%20Python%20%235357&logo=python&style=flat-square)](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5357)
 [![Apache](https://img.shields.io/github/pulls/detail/state/apache/superset/46141?label=Superset%20%2346141&logo=apache&style=flat-square)](https://github.com/apache/superset/pull/46141)
 
+
 ### Software Supply Chain Security
 
 [![Sigstore](https://img.shields.io/badge/Sigstore-Cosign-00A3E0?style=flat-square&logo=sigstore&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L91)
 [![SLSA](https://img.shields.io/badge/SLSA-Build_Provenance-6554C0?style=flat-square)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L93)
 [![npm](https://img.shields.io/badge/npm-Provenance-CB3837?style=flat-square&logo=npm)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L150)
 [![Unsafe](https://img.shields.io/badge/unsafe-forbidden-success?style=flat-square&logo=rust&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/Cargo.toml#L23)
-[![Dependencies](https://deps.rs/repo/github/dennislee928/AgentForge-Guard/status.svg)](https://deps.rs/repo/github/dennislee928/AgentForge-Guard)
+[![dependency status](https://deps.rs/crate/configguard-core/0.1.3/status.svg)](https://deps.rs/crate/configguard-core/0.1.3)
+[![REUSE status](https://api.reuse.software/badge/github.com/dennislee928/ConfigGuard)](https://api.reuse.software/info/github.com/dennislee928/ConfigGuard)
+
 
 ### Engineering & Quality Assurance
 
