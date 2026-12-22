@@ -119,6 +119,8 @@
 
 ### Open-source Contributions
 
+<!-- LFX public profile: add the badge after https://app.lfx.dev/u/<LFID> shows OpenTelemetry Contributor. Do not invent an LFID. -->
+
 [![OTel](https://img.shields.io/badge/OpenTelemetry-Released_Contributor-7C3AED?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.167.0/CHANGELOG.md#L269)
 [![Apache](https://img.shields.io/badge/Apache_Superset-Contributor-D22128?style=for-the-badge&logo=apache&logoColor=white)](https://github.com/apache/superset/pull/46141)
 
@@ -133,6 +135,8 @@
 [![SLSA](https://img.shields.io/badge/SLSA-Build_Provenance-6554C0?style=flat-square)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L93)
 [![npm](https://img.shields.io/badge/npm-Provenance-CB3837?style=flat-square&logo=npm)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L150)
 [![Unsafe](https://img.shields.io/badge/unsafe-forbidden-success?style=flat-square&logo=rust&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/Cargo.toml#L23)
+[![agentforge-guard dependencies](https://deps.rs/crate/agentforge-guard/1.0.0-rc.6/status.svg)](https://deps.rs/crate/agentforge-guard/1.0.0-rc.6)
+[![configguard-cli dependencies](https://deps.rs/crate/configguard-cli/latest/status.svg)](https://deps.rs/crate/configguard-cli)
 [![dependency status](https://deps.rs/crate/configguard-core/0.1.3/status.svg)](https://deps.rs/crate/configguard-core/0.1.3)
 [![REUSE status](https://api.reuse.software/badge/github.com/dennislee928/ConfigGuard)](https://api.reuse.software/info/github.com/dennislee928/ConfigGuard)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18517/badge)](https://www.bestpractices.dev/projects/18517)
