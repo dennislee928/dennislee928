@@ -141,6 +141,8 @@
 [![REUSE status](https://api.reuse.software/badge/github.com/dennislee928/ConfigGuard)](https://api.reuse.software/info/github.com/dennislee928/ConfigGuard)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18517/badge)](https://www.bestpractices.dev/projects/18517)
 
+###
+<a href="https://www.bestpractices.dev/projects/18517"><img src="https://www.bestpractices.dev/projects/18517/badge"></a>
 ### Engineering & Quality Assurance
 
 [![Parity](https://img.shields.io/badge/CLI_Parity-Rust_%7C_Node.js_%7C_Go-00897B?style=flat-square)](https://github.com/Jest-Test-Team/onchain-qa/blob/main/scripts/cli-parity.sh)
