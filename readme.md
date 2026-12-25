@@ -118,8 +118,12 @@
 
 
 ### Open-source Contributions
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18517/badge)](https://www.bestpractices.dev/projects/18517)
-</br>
+
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18517/badge)](https://www.bestpractices.dev/en/projects/18517/silver)</br>
+[![OpenSSF Baseline](https://www.bestpractices.dev/projects/18517/baseline)](https://www.bestpractices.dev/en/projects/18517/baseline-3)</br>
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dennislee928/AgentForge-Guard/badge)](https://scorecard.dev/viewer/?uri=github.com/dennislee928/AgentForge-Guard)</br>
+
+
 [![LFX](https://img.shields.io/badge/LFX-OpenTelemetry_Contributor-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white)](https://app.lfx.dev/u/dennislee928)</br>
 [![Holopin](https://img.shields.io/badge/Holopin-@dennislee928-00C853?style=for-the-badge)](https://www.holopin.io/@dennislee928)</br>
 [![OTel](https://img.shields.io/badge/OpenTelemetry-Released_Contributor-7C3AED?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.167.0/CHANGELOG.md#L269)</br>
