@@ -118,28 +118,29 @@
 
 
 ### Open-source Contributions
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18517/badge)](https://www.bestpractices.dev/projects/18517)
+</br>
+[![LFX](https://img.shields.io/badge/LFX-OpenTelemetry_Contributor-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white)](https://app.lfx.dev/u/dennislee928)</br>
+[![Holopin](https://img.shields.io/badge/Holopin-@dennislee928-00C853?style=for-the-badge)](https://www.holopin.io/@dennislee928)</br>
+[![OTel](https://img.shields.io/badge/OpenTelemetry-Released_Contributor-7C3AED?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.167.0/CHANGELOG.md#L269)</br>
+[![Apache](https://img.shields.io/badge/Apache_Superset-Contributor-D22128?style=for-the-badge&logo=apache&logoColor=white)](https://github.com/apache/superset/pull/46141)</br>
 
-[![LFX](https://img.shields.io/badge/LFX-OpenTelemetry_Contributor-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white)](https://app.lfx.dev/u/dennislee928)
-[![Holopin](https://img.shields.io/badge/Holopin-@dennislee928-00C853?style=for-the-badge)](https://www.holopin.io/@dennislee928)
-[![OTel](https://img.shields.io/badge/OpenTelemetry-Released_Contributor-7C3AED?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.167.0/CHANGELOG.md#L269)
-[![Apache](https://img.shields.io/badge/Apache_Superset-Contributor-D22128?style=for-the-badge&logo=apache&logoColor=white)](https://github.com/apache/superset/pull/46141)
-
-[![Go](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-collector-contrib/53246?label=OTel%20Go%20%2353246&logo=go&style=flat-square)](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53246)
-[![Python](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-python-contrib/5357?label=OTel%20Python%20%235357&logo=python&style=flat-square)](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5357)
+[![Go](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-collector-contrib/53246?label=OTel%20Go%20%2353246&logo=go&style=flat-square)](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53246)</br>
+[![Python](https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-python-contrib/5357?label=OTel%20Python%20%235357&logo=python&style=flat-square)](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5357)</br>
 [![Apache](https://img.shields.io/github/pulls/detail/state/apache/superset/46141?label=Superset%20%2346141&logo=apache&style=flat-square)](https://github.com/apache/superset/pull/46141)
 
 
 ### Software Supply Chain Security
 
-[![Sigstore](https://img.shields.io/badge/Sigstore-Cosign-00A3E0?style=flat-square&logo=sigstore&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L91)
-[![SLSA](https://img.shields.io/badge/SLSA-Build_Provenance-6554C0?style=flat-square)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L93)
-[![npm](https://img.shields.io/badge/npm-Provenance-CB3837?style=flat-square&logo=npm)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L150)
-[![Unsafe](https://img.shields.io/badge/unsafe-forbidden-success?style=flat-square&logo=rust&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/Cargo.toml#L23)
-[![agentforge-guard dependencies](https://deps.rs/crate/agentforge-guard/1.0.0-rc.6/status.svg)](https://deps.rs/crate/agentforge-guard/1.0.0-rc.6)
-[![configguard-cli dependencies](https://deps.rs/crate/configguard-cli/latest/status.svg)](https://deps.rs/crate/configguard-cli)
-[![dependency status](https://deps.rs/crate/configguard-core/0.1.3/status.svg)](https://deps.rs/crate/configguard-core/0.1.3)
-[![REUSE status](https://api.reuse.software/badge/github.com/dennislee928/ConfigGuard)](https://api.reuse.software/info/github.com/dennislee928/ConfigGuard)
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18517/badge)](https://www.bestpractices.dev/projects/18517)
+[![Sigstore](https://img.shields.io/badge/Sigstore-Cosign-00A3E0?style=flat-square&logo=sigstore&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L91)</br>
+[![SLSA](https://img.shields.io/badge/SLSA-Build_Provenance-6554C0?style=flat-square)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L93)</br>
+[![npm](https://img.shields.io/badge/npm-Provenance-CB3837?style=flat-square&logo=npm)](https://github.com/dennislee928/AgentForge-Guard/blob/main/.github/workflows/release.yml#L150)</br>
+[![Unsafe](https://img.shields.io/badge/unsafe-forbidden-success?style=flat-square&logo=rust&logoColor=white)](https://github.com/dennislee928/AgentForge-Guard/blob/main/Cargo.toml#L23)</br>
+[![agentforge-guard dependencies](https://deps.rs/crate/agentforge-guard/1.0.0-rc.6/status.svg)](https://deps.rs/crate/agentforge-guard/1.0.0-rc.6)</br>
+[![configguard-cli dependencies](https://deps.rs/crate/configguard-cli/latest/status.svg)](https://deps.rs/crate/configguard-cli)</br>
+[![dependency status](https://deps.rs/crate/configguard-core/0.1.3/status.svg)](https://deps.rs/crate/configguard-core/0.1.3)</br>
+[![REUSE status](https://api.reuse.software/badge/github.com/dennislee928/ConfigGuard)](https://api.reuse.software/info/github.com/dennislee928/ConfigGuard)</br>
+
 
 ###
 <a href="https://www.bestpractices.dev/projects/18517"><img src="https://www.bestpractices.dev/projects/18517/badge"></a>
